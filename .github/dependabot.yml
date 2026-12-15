@@ -42,7 +42,7 @@ updates:
   schedule:
     interval: weekly
     day: thursday
-    time: 04:00
+    time: '04:00'
     timezone: Etc/UTC
   groups:
     codeql:
